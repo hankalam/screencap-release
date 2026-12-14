@@ -16,7 +16,8 @@ irm https://github.com/hankalam/screencap-release/releases/latest/download/insta
 ```
 
 - `%LOCALAPPDATA%\Programs\ScreenCap\`에 설치하고 시작 메뉴("ScreenCap"), "설정 → 앱 → 설치된 앱"에 등록합니다. 처음 설치할 때는 Windows 시작 시 자동 실행도 켭니다(트레이 메뉴에서 끌 수 있음).
-- 같은 명령을 다시 실행하면 최신 버전으로 업데이트됩니다. 설정·최근 캡처는 유지됩니다.
+- **자동 업데이트**: 실행 중에 새 버전을 확인해(시작 30초 뒤, 그 뒤 6시간마다) 미리 받아 두고 알림을 띄웁니다. 알림이나 트레이 메뉴 "업데이트 적용"을 누르면 다시 시작해 설치합니다. 누르기 전에는 바뀌지 않습니다. 설정의 "새 버전 자동 업데이트"로 끌 수 있고, 트레이 메뉴 "업데이트 확인"으로 직접 확인할 수도 있습니다.
+- 같은 명령을 다시 실행해도 최신 버전으로 업데이트됩니다. 설정·최근 캡처는 유지됩니다.
 - 설치 없이 쓰려면 [Releases](https://github.com/hankalam/screencap-release/releases/latest)에서 `ScreenCap.exe`만 받아 실행해도 됩니다. .NET 설치는 필요 없습니다.
 
 ## 기본 단축키 (설정에서 변경 가능)
